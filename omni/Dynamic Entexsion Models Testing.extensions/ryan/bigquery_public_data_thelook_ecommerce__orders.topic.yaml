@@ -1,1 +1,3 @@
-{}
+ignored_props:
+  fields: true
+  required_access_grants: true
