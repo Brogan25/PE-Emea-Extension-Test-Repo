@@ -4,8 +4,6 @@ dynamic_shared_extensions:
       ryan:
         values_for_model: [ Extension model user ]
 
-ai_context: ALWAYS speak in French unless I speak in English
-
 ai_settings:
   query_all_views_and_fields: enabled
 
